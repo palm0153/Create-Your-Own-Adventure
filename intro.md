@@ -1,1 +1,1 @@
-You wake up in an empty room with nothing but a table and on that table are a red pill or a blue and a note saying "Swallow one or die". 
+You wake up in an empty room filled with colored doors. You try opening the door behind you but it's locked. Seems like you are being forced to enter one of the doors. Which door are you gonna open?
