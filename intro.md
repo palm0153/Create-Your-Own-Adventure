@@ -1,0 +1,1 @@
+You wake up in an empty room with nothing but a table and on that table are a red pill or a blue and a note saying "Swallow one or die". 
