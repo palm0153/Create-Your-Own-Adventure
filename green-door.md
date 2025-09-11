@@ -1,0 +1,1 @@
+You open the red door and you enter what seem to be the Super Smash Bros world and you turn into Mario/Princess Peach.
