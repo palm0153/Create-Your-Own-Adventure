@@ -1,0 +1,2 @@
+You take a deep breath and push the red door open. The room beyond glows faintly, lit by flickering torches on stone walls. A faint humming sound fills the air, as if the walls themselves are alive. At the center of the room stands a pedestal with a small glowing crystal on top. You feel a pull toward it, but in the corner you notice a narrow passage leading deeper inside.  
+What will you do next?  
