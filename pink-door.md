@@ -1,0 +1,1 @@
+You open the pink door and find yourself in a Barbie world. Everything is beautiful.
